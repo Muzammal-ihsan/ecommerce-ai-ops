@@ -1,0 +1,40 @@
+Product: Running Shoes Pro
+SKU: SHOE-001
+Category: Footwear
+Price: 4500 PKR
+Stock: 50 units available
+Description: Lightweight running shoes with air cushion sole. Available in sizes 6 to 12. Colors: Black, White, Red.
+Features: Anti-slip grip, breathable mesh upper, foam padding, 1 year warranty.
+
+Product: Leather Tote Bag
+SKU: BAG-005
+Category: Bags
+Price: 1100 PKR
+Stock: 30 units available
+Description: Premium leather tote bag for daily use. Available in Brown and Black.
+Features: Multiple inner pockets, zipper closure, shoulder strap included, water resistant.
+
+Product: Smart Watch Series 3
+SKU: WATCH-012
+Category: Electronics
+Price: 8900 PKR
+Stock: 15 units available
+Description: Fitness tracker with heart rate monitor and sleep tracking.
+Features: 7 day battery life, waterproof, GPS, Bluetooth 5.0, compatible with Android and iOS.
+
+Product: Cotton Casual Shirt
+SKU: SHIRT-023
+Category: Clothing
+Price: 1800 PKR
+Stock: 100 units available
+Description: 100% cotton casual shirt for men. Available in sizes S, M, L, XL.
+Colors: Blue, White, Grey, Green.
+Features: Machine washable, wrinkle resistant, breathable fabric.
+
+Product: Wireless Earbuds X1
+SKU: EAR-007
+Category: Electronics
+Price: 3200 PKR
+Stock: 25 units available
+Description: True wireless earbuds with active noise cancellation.
+Features: 24 hour battery with case, IPX5 water resistant, touch controls, 10mm drivers.
